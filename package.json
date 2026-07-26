@@ -1,0 +1,41 @@
+{
+  "name": "imdb-sentiment-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered sentiment analysis for IMDB movie reviews with analytics dashboard",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "backend:dev": "cd backend && python -m uvicorn main:app --reload",
+    "backend:install": "cd backend && pip install -r requirements.txt"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saynomorecode/dfhf.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "next": "^16.2.12",
+    "lucide-react": "^0.408.0",
+    "swr": "^2.2.4"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.4",
+    "typescript": "^6.0.3",
+    "@types/react": "^19.0.0",
+    "@types/node": "^20.0.0",
+    "tailwindcss": "^4.3.3",
+    "postcss": "^8.5.23",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.2.12",
+    "@testing-library/react": "^15.0.0",
+    "@testing-library/jest-dom": "^6.1.0",
+    "vitest": "^1.0.0"
+  }
+}
