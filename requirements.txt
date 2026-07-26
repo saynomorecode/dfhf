@@ -1,0 +1,6 @@
+pandas
+nltk
+flask
+scikit-learn
+Scikit-plot
+seaborn
